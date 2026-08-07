@@ -1,0 +1,8 @@
+# Message shown in the action bar when a player is blocked by Moss Carpet.
+# Supports '&' color codes.
+deny-message: '&cYou are not allowed to pass this Moss Carpet!'
+
+# UUIDs of players allowed to walk on Moss Carpet.
+# Managed automatically via /mossadd and /mossremove — you normally
+# don't need to edit this by hand.
+allowed-players: []

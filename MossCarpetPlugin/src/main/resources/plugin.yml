@@ -1,0 +1,21 @@
+name: MossCarpetPlugin
+version: '1.0.0'
+main: com.example.mosscarpet.MossCarpetPlugin
+api-version: '1.21'
+author: You
+description: Blocks players from walking on Moss Carpet unless whitelisted.
+
+commands:
+  mossadd:
+    description: Allow a player to pass through Moss Carpet.
+    usage: /mossadd <offlineplayer>
+    permission: mosscarpet.admin
+  mossremove:
+    description: Disallow a player from passing through Moss Carpet.
+    usage: /mossremove <offlineplayer>
+    permission: mosscarpet.admin
+
+permissions:
+  mosscarpet.admin:
+    description: Allows managing the Moss Carpet whitelist.
+    default: op
